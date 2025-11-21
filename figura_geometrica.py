@@ -1,7 +1,7 @@
-class figura_geometrica:
+class Figura_geometrica:
     def __init__(self, ancho, alto):
-        self._ancho = ancho
-        self._alto = alto
+        self.ancho = ancho
+        self.alto = alto
 
     @property
     def ancho(self):

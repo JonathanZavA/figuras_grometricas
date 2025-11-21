@@ -12,4 +12,4 @@ class Rectangulo(Figura_geometrica):
         return 2 * (self._ancho + self._alto)
 
     def __str__(self):
-        return f"Rectangulo [Ancho: {self._ancho}, Alto: {self._alto}]"
+        return f"Detalles del rectangulo\nAncho: {self._ancho}, Alto: {self._alto}"
